@@ -25,6 +25,16 @@ Upload an image and the application uses an AI model to analyse the item and pro
 - OpenRouter API
 - AI-powered image analysis
 
+## AI Disclosure
+
+ReSort AI uses artificial intelligence to support waste identification and provide disposal guidance.
+
+- AI-powered image analysis is used to identify uploaded waste items and suggest relevant waste categories.
+- AI-generated classifications and disposal recommendations may not always be accurate.
+- Results should be treated as informational guidance and independently verified where necessary.
+
+AI tools were also used as development aids during the creation of this project. The implementation, project decisions, and final integration were reviewed by the developer.
+
 ## Getting Started
 
 ### 1. Clone the repository
